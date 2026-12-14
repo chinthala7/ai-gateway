@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+# Local data and configuration
+*.db
+*.db-*
+*.sqlite*
+.env
+.env.*
+!.env.example
+# Generated packages, local files
+*.zip
+.DS_Store
+dist/
+build/
